@@ -54,7 +54,7 @@ Elk taalmodel kan per gesprek maar een beperkte hoeveelheid tekst verwerken: het
 
 Daarnaast houdt UvA AI Chat alleen de laatste 30 berichten van een gesprek in de actieve context. Zo blijven de antwoorden nauwkeurig en blijven energieverbruik en kosten beperkt. Oudere berichten vallen buiten de actieve context, tenzij je het gesprek laat samenvatten.
 
-UvA AI Chat geeft een melding wanneer je 30 berichten bereikt en wanneer het contextvenster voor 40% gevuld is. Je kunt het gesprek dan laten samenvatten of gewoon doorgaan. Bij een samenvatting kun je zelf aangeven wat er zeker in moet. Zodra het contextvenster vol is, kunt u in dezelfde chat verdergaan met een samenvatting of een nieuwe chat starten.
+UvA AI Chat geeft een melding wanneer je 30 berichten bereikt en wanneer het contextvenster voor 40% gevuld is. Je kunt het gesprek dan laten samenvatten of gewoon doorgaan. Bij een samenvatting kun je zelf aangeven wat er zeker in moet. Zodra het contextvenster vol is, kun je in dezelfde chat verdergaan met een samenvatting of een nieuwe chat starten. Wordt een chat te lang, dan krijg je een duidelijke melding over wat er is gebeurd.
 
 **Geheugen**
 
@@ -104,7 +104,11 @@ Een van de krachtigste functies van UvA AI Chat is dat je je eigen documenten ku
 
 ### Uploaden van documenten
 
-Met de UvA AI Chat kun je eenvoudig documenten uploaden. Ga naar het vak voor tekstinvoer onderaan het scherm en klik op het paperclip-icoon <Icon name="attach_file" color="black" size={20} />. Kies vervolgens de bestanden die je wilt toevoegen vanaf jouw computer. Na het uploaden zijn de documenten direct beschikbaar voor verdere verwerking binnen het huidige gesprek.
+Met de UvA AI Chat kun je eenvoudig documenten uploaden. Ga naar het vak voor tekstinvoer onderaan het scherm, klik op het plusteken <Icon name="Plus" color="black" size={20} /> en kies **Upload file** <Icon name="attach_file" color="black" size={20} />. Kies vervolgens de bestanden die je wilt toevoegen vanaf jouw computer. Na het uploaden zijn de documenten direct beschikbaar voor verdere verwerking binnen het huidige gesprek.
+
+Zolang je bestanden nog uploaden, kun je je bericht nog niet versturen. Zo komen je bijlagen altijd bij de assistent aan.
+
+**Tip!** Plak je een heel lange tekst in het tekstvak? Dan voegt UvA AI Chat de tekst als bestand bij, zodat je bericht goed leesbaar blijft.
 
 ### Ondersteunde bestandsformaten
 
@@ -120,7 +124,7 @@ Eenmaal geüpload, doet de AI niets met het document totdat je een instructie ge
 
 Een onderzoeker werkt aan een literatuurstudie en heeft een 50 pagina's tellend rapport in PDF-formaat dat relevant is voor haar onderzoek.
 
-1. **Uploaden:** Ze klikt op de paperclip en uploadt het PDF-rapport naar de chat.
+1. **Uploaden:** Ze klikt op het plusteken, kiest **Upload file** en uploadt het PDF-rapport naar de chat.
 2. **Prompten:** Vervolgens stelt ze een specifieke vraag over de inhoud van het document. Een effectieve prompt zou kunnen zijn: "Analyseer het zojuist geüploade rapport en identificeer alle secties die betrekking hebben op duurzaam beleid ('sustainable policy'). Geef een samenvatting in bullet points van de belangrijkste aanbevelingen die in die secties worden gedaan. Citeer per aanbeveling het paginanummer waar deze te vinden is."
 
 Met deze aanpak bespaart de onderzoeker tijd en ontvangt ze een specifieke, gerichte analyse van de geüploade tekst, direct toepasbaar voor haar eigen werk.
@@ -135,7 +139,7 @@ De technologie waarmee het uploaden en analyseren van documenten werkt, wordt Re
 
 Naast tekstuele taken kan de UvA AI Chat ook afbeeldingen genereren op basis van jouw beschrijvingen. Dit kan nuttig zijn voor het maken van illustraties voor presentaties, het visualiseren van concepten of voor creatieve projecten.
 
-Om een afbeelding te genereren, vraag je simpelweg in het tekstvak van de UvA AI Chat om een afbeelding te maken. Net als bij tekstuele prompts, geldt ook hier: hoe gedetailleerder en specifieker jouw beschrijving, hoe beter het resultaat zal aansluiten bij jouw verwachtingen. Zoals altijd kun je AI vragen om jou te helpen je prompt op te stellen. De beeldgenerator in UvA AI Chat is nog niet goed in het creëren van afbeeldingen waar ook tekst in staat.
+Om een afbeelding te genereren, vraag je simpelweg in het tekstvak van de UvA AI Chat om een afbeelding te maken. Wil je zeker weten dat er een afbeelding wordt gemaakt? Zet dan via de drie puntjes <Icon name="more_vert" color="black" size={20} /> in het tekstvak **Image Generation** aan. Net als bij tekstuele prompts, geldt ook hier: hoe gedetailleerder en specifieker jouw beschrijving, hoe beter het resultaat zal aansluiten bij jouw verwachtingen. Zoals altijd kun je AI vragen om jou te helpen je prompt op te stellen. De beeldgenerator in UvA AI Chat is nog niet goed in het creëren van afbeeldingen waar ook tekst in staat.
 
 ### Praktijkvoorbeeld van een gedetailleerde afbeeldingsprompt
 
@@ -146,7 +150,7 @@ In plaats van een vraag zoals "maak een afbeelding van een bloem", kun je een ve
 
 ### Afbeeldingen analyseren
 
-Gebruik het foto-icoon <Icon name="image" color="black" size={20} /> rechtsonder in het tekstvak om afbeeldingen toe te voegen. Na uploaden kan de AI een afbeelding beschrijven en de inhoud interpreteren. Zorg er wel voor dat je er een prompt bij voegt met een goede beschrijving van wat je wilt dat de AI analyseert. Let op: De AI kan tekst, grafieken of tabellen in een afbeelding niet altijd goed interpreteren. Naast het uploaden van afbeeldingen via het paperclip-icoon <Icon name="attach_file" color="black" size={20} /> kun je nu ook afbeeldingen rechtstreeks in de chat plakken. Kopieer eenvoudig een afbeelding van je computer of van een webpagina en plak deze in het tekstveld van UvA AI Chat. De afbeelding wordt automatisch geüpload en is direct klaar voor analyse.
+Om een afbeelding toe te voegen, klik je in het tekstvak op het plusteken <Icon name="Plus" color="black" size={20} /> en kies je **Upload file**. Na uploaden kan de AI een afbeelding beschrijven en de inhoud interpreteren. Zorg er wel voor dat je er een prompt bij voegt met een goede beschrijving van wat je wilt dat de AI analyseert. Let op: De AI kan tekst, grafieken of tabellen in een afbeelding niet altijd goed interpreteren. Naast het uploaden van afbeeldingen via **Upload file** kun je ook afbeeldingen rechtstreeks in de chat plakken. Kopieer eenvoudig een afbeelding van je computer of van een webpagina en plak deze in het tekstveld van UvA AI Chat. De afbeelding wordt automatisch geüpload en is direct klaar voor analyse.
 
 - - -
 
@@ -186,7 +190,7 @@ Via Instellingen → Spraak → Stem kun je een stem kiezen voor tekst-naar-spra
 
 ### De AI toegang geven tot het internet
 
-UvA AI Chat heeft een 'knowledge cutoff'; de kennis is niet actueel. Om de AI met recente, online informatie te laten werken, kun je de internetzoekfunctie inschakelen. Klik hiervoor in een chatvenster rechtsboven op het 'zakmes'-icoon <Icon name="tune" color="black" size={20} /> en vink 'Internet Search' aan. Nadat je de functie hebt geactiveerd, is het belangrijk dat je in je opdracht vermeldt dat de AI het internet moet gebruiken. Begin je vraag bijvoorbeeld met: "Zoek op het internet naar...". Houd er rekening mee dat deze functionaliteit nog in ontwikkeling is en niet altijd feilloos werkt.
+UvA AI Chat heeft een 'knowledge cutoff'; de kennis is niet actueel. Om de AI met recente, online informatie te laten werken, kun je de internetzoekfunctie inschakelen. Of de assistent op internet mag zoeken, stel je in via **Settings** <Icon name="Settings" color="black" size={20} /> > **General** > **Internet Search**. Wil je zeker weten dat de AI in een chat op internet zoekt? Klik dan in het tekstvak op de drie puntjes <Icon name="more_vert" color="black" size={20} /> en kies **Internet Search**. Het helpt ook om in je opdracht te vermelden dat de AI het internet moet gebruiken. Begin je vraag bijvoorbeeld met: "Zoek op het internet naar...". Houd er rekening mee dat deze functionaliteit nog in ontwikkeling is en niet altijd feilloos werkt.
 
 ### Gebruik de Web Scraper-tool
 
@@ -213,6 +217,7 @@ UvA AI Chat heeft toegang tot een **`web_scrape`**-tool waarmee het de inhoud va
 * Leest **statische inhoud**, dynamisch geladen inhoud (bijv. JavaScript-gegenereerde pagina's) wordt mogelijk niet altijd volledig weergegeven
 * Bladert **niet** zelfstandig door het web, je moet zelf een URL opgeven
 * UvA AI Chat kan slechts **één pagina per bericht** scrapen
+* Blokkeert een website de toegang, dan krijg je daarover een duidelijke melding
 
 **Voorbeeldgebruik**
 
@@ -230,7 +235,7 @@ De functie 'Artefacten' in UvA AI Chat is een krachtige tool die is ontworpen om
 
 ### Hoe gebruik je artefacten
 
-1. **Activeer de functie:** Om te beginnen moet u de functie 'Artifact Creation' selecteren binnen de UvA AI Chat-interface (klik op de drie puntjes). Hiermee geeft u aan de AI aan dat u een output zoekt in een apart venster voor verdere bewerking.
+1. **Activeer de functie:** Om te beginnen moet u de functie 'Artifact Creation' selecteren binnen de UvA AI Chat-interface (klik op de drie puntjes <Icon name="more_vert" color="black" size={20} /> in het tekstvak). Hiermee geeft u aan de AI aan dat u een output zoekt in een apart venster voor verdere bewerking.
 2. **Geef een duidelijke opdracht:** Typ in het chatvenster een opdracht die het onderwerp en het type artefact dat je nodig hebt duidelijk definieert. Je zou de AI bijvoorbeeld kunnen vragen: "Maak een artefact waarin de Keynesiaanse en Neoklassieke economische theorieën worden vergeleken."
 3. **Bekijk de gegenereerde output:** De AI produceert vervolgens een artefact op basis van je verzoek. In het voorbeeld van de economische theorieën zou de output een overzicht kunnen zijn van de belangrijkste principes, aannames en politieke implicaties.
 4. **Werk samen aan revisies:** Het platform stelt je in staat om het artefact gezamenlijk te verfijnen. Je kunt direct bewerkingen uitvoeren in het speciale tekst- of codevenster, of je kunt de AI verdere instructies geven in de chat om een specifiek gedeelte van het artefact te wijzigen of uit te breiden. Je kunt ook stukken tekst of code selecteren en de AI vragen die aan te passen.
@@ -242,7 +247,13 @@ In Artifacts kun je ook prototypes bouwen van websites, interactieve apps, datav
 
 Al je artefacten staan ook verzameld op een aparte pagina, zodat je ze kunt terugvinden zonder door je chats te zoeken. Om deze pagina te openen, klik je op het code-icoon <Icon name="Code" color="black" size={20} /> in de linker zijbalk.
 
-De pagina geeft een overzicht van de artefacten uit al je chats, verdeeld in Apps en Documents. Een nieuw artefact maken kan hier niet: dat doe je nog steeds in een chat, zoals hierboven beschreven. Wat de pagina toevoegt, is dat je je artefacten los van de chat kunt openen en bewerken.
+De pagina geeft een overzicht van de artefacten uit al je chats. Wat de pagina toevoegt, is dat je je artefacten los van de chat kunt terugvinden, openen en bewerken:
+
+* **Filters:** met **All**, **Apps** en **Documents** bovenaan de pagina toon je één soort artefact.
+* **Zoeken en sorteren:** met het zoekveld vind je een artefact terug. Met de sorteerknop zet je de artefacten op volgorde van aanmaakdatum, bewerkingsdatum, naam of aantal versies. Je kunt ook overschakelen naar een lijstweergave.
+* **Vastzetten:** zet de artefacten die je het meest gebruikt vast, zodat je ze snel terugvindt. Klik op het punaise-icoon op een artefact, of klik op de drie puntjes <Icon name="more_vert" color="black" size={20} /> ernaast en kies **Pin**.
+
+Een nieuw artefact maken kan op deze pagina niet: de knop **Make new** opent een nieuwe chat, waarin je het artefact maakt zoals hierboven beschreven.
 
 Klik op een artefact om het op volledig scherm te openen. Van daaruit kun je:
 
@@ -338,17 +349,19 @@ Voor codebestanden kan UvA AI Chat veel verschillende programmeertalen genereren
 
 - - -
 
-## 2.8 Diagrammen maken met *Mermaid*
+## 2.8 Diagrammen maken met Mermaid
 
 UvA AI Chat kan je helpen om diagrammen te maken met behulp van **Mermaid**. Mermaid is een eenvoudige, tekstgebaseerde manier om diagrammen te beschrijven. Dit is handig voor het visualiseren van complexe processen, het organiseren van ideeën, of het maken van schema’s voor presentaties en verslagen.
 
-### Hoe maak je een Mermaid-diagram?
+**Hoe maak je een Mermaid-diagram?**
 
-Om een diagram te krijgen dat je direct kunt gebruiken, moet je expliciet vragen om een Mermaid-diagram, zoals in het voorbeeld hieronder:
+Om een diagram te krijgen dat je direct kunt gebruiken, moet je expliciet vragen om een Mermaid-diagram, bijvoorbeeld:
 
-<img src="/img/uploads/screenshot-2026-03-03-at-15.42.51.png" alt="UvA AI Chat" style={{width: '100%', marginBottom: '2rem'}} />
+> "Maak een Mermaid-flowchart van het schrijfproces: brainstormen, een opzet maken, een eerste versie schrijven, feedback vragen, herschrijven en corrigeren."
 
-### Andere soorten diagrammen
+UvA AI Chat maakt het diagram als artefact: het opent in een paneel naast de chat. Daar wissel je tussen het diagram (**Preview**) en de code (**Code**), zoom je in en uit, en kun je het diagram downloaden of kopiëren (zie paragraaf 2.6).
+
+**Andere soorten diagrammen**
 
 Je kunt UvA AI Chat op dezelfde manier vragen voor allerlei soorten Mermaid-diagrammen, bijvoorbeeld:
 
@@ -360,7 +373,7 @@ Formuleer je prompt bijvoorbeeld zo:
 
 “Create a pie chart in Mermaid to show division of types of pie: Apple (30) Cherry (20) Pumpkin (25) Blueberry (15) Pecan (10)”
 
-<img src="/img/uploads/screenshot-2026-03-05-at-10.10.24.png" alt="UvA AI Chat" style={{width: '100%', marginBottom: '2rem'}} />
+**Tip!** Voor een snelle grafiek of een diagram direct in het gesprek heb je Mermaid niet nodig: zie paragraaf 2.11.
 
 - - -
 
@@ -399,3 +412,27 @@ Generative UI maakt UvA AI Chat ook meer conversationeel. De chat kan **vervolgv
 Op deze manier kan Generative UI een meer begeleid leerproces ondersteunen. Je kunt het gebruiken om stap voor stap door cursusmateriaal heen te gaan, retrieval practice te oefenen, verwarrende concepten te verduidelijken en je eigen documenten om te zetten in actieve studieoefeningen.
 
 Houd er rekening mee dat een door AI gegenereerde quiz en de beoordeling daarvan fouten of hallucinaties kunnen bevatten, en geen officiële of representatieve toetsing vormen van een cursus of module. Gebruik de quiz als studiehulpmiddel, niet als definitieve indicatie van wat er getoetst zal worden of hoe je werk beoordeeld zou worden.
+
+- - -
+
+## 2.11 Grafieken en diagrammen in je chat
+
+UvA AI Chat kan interactieve grafieken en diagrammen direct in het gesprek tekenen. Die helpen als je een trend in een reeks getallen wilt zien, opties naast elkaar wilt vergelijken of wilt begrijpen hoe de stappen van een proces samenhangen.
+
+Je kunt er direct om vragen, bijvoorbeeld:
+
+> "Laat in een grafiek zien hoe de gemiddelde maandtemperatuur in Amsterdam over het jaar verandert."\
+> "Maak een diagram van de stappen in het peerfeedbackproces."\
+> "Zet deze drie onderzoeksmethoden naast elkaar."
+
+Je kunt de assistent ook zelf laten bepalen wanneer een visual helpt.
+
+<img src="/img/uploads/screenshot-2026-12-09-chart-in-chat.png" alt="UvA AI Chat" style={{width: '100%', marginBottom: '2rem'}} />
+
+De grafieken zijn interactief: beweeg met je muis over een punt om de precieze waarde te zien. Controleer, net als bij andere AI-output, de cijfers achter een grafiek voordat je die gebruikt.
+
+**Visuals uitzetten**
+
+Liever antwoorden zonder visuals? Klik linksonder op **Settings** <Icon name="Settings" color="black" size={20} />, kies **Beta Features** en zet **Inline Visuals** uit.
+
+Wil je een diagram dat je kunt bewerken of hergebruiken in een ander document? Vraag dan om een Mermaid-diagram (paragraaf 2.8).

@@ -6,11 +6,13 @@ slug: /personalization-collaboration
 ---
 ## 3.1 Persoonlijke instellingen: Custom Instructions en Memory
 
-Om UvA AI Chat optimaal te kunnen gebruiken is het belangrijk om het te configureren naar jouw wensen. Om dit te doen, navigeer je naar de instellingen, hiervoor klik je op **Settings** <Icon name="Settings" color="black" size={20} /> helemaal links onderin op het scherm. Hier kun je direct jouw voorkeuren voor het thema (licht/donker) instellen. Daarna klik je op 'Personalization' voor de belangrijkste gebruiksinstellingen:
+Om UvA AI Chat optimaal te kunnen gebruiken is het belangrijk om het te configureren naar jouw wensen. Om dit te doen, navigeer je naar de instellingen, hiervoor klik je op **Settings** <Icon name="Settings" color="black" size={20} /> helemaal links onderin op het scherm. Onder **General** kun je direct jouw voorkeuren voor het thema (licht, donker of systeem) en de taal instellen. Daarna klik je op 'Personalization' voor de belangrijkste gebruiksinstellingen:
 
 * **'Memory Creation' (Geheugencreatie):** Schakel deze optie in om de UvA AI Chat informatie over jouw eerdere prompts en gesprekken te laten opslaan in het geheugen. Dit stelt de AI in staat om context uit eerdere interacties te onthouden. Een voorbeeld van zulke context kan zijn dat je astronomie studeert of dat je bijvoorbeeld koken als hobby hebt.
 * **'Memory Context' (Geheugencontext):** Om de chat de opgeslagen 'memories' daadwerkelijk te laten gebruiken in nieuwe gesprekken, dient je ook deze optie in te schakelen.
-* **'Memory Management' (Geheugencontext):** Bekijk en beheer hier welke informatie UvA AI Chat heeft opgeslagen over jou in het geheugen. Je kunt hier opgeslagen 'Memories' zelf aanpassen of verwijderen.
+* **'Memory Management' (Geheugenbeheer):** Bekijk en beheer hier welke informatie UvA AI Chat heeft opgeslagen over jou in het geheugen. Je kunt hier opgeslagen 'Memories' zelf aanpassen of verwijderen.
+* **'Conversation Style' (Gespreksstijl):** Stel de algemene stijl van de antwoorden van de assistent in.
+* **'Use Custom Instructions' (Aangepaste instructies gebruiken):** Zet je aangepaste instructies aan of uit.
 * **'Custom Instructions' (Aangepaste Instructies):** Geef hierin aan hoe je wilt dat de AI zich gedraagt, opstelt of in welke stijl de AI standaard moet schrijven. Deze instructies worden op de achtergrond meegenomen in elk gesprek dat je start (behalve als je een Persona gebruikt).
 
 
@@ -44,7 +46,7 @@ Stel dat je vaak Engelse academische teksten schrijft en deze wilt laten control
 4. Plak jouw prompt in het tekstveld: "Analyseer de bijgevoegde Engelse tekst. Je fungeert als een ervaren redacteur voor een wetenschappelijk tijdschrift. Identificeer en corrigeer zinnen die te informeel zijn voor een wetenschappelijke publicatie. Vervang spreektaal door formele alternatieven, controleer op consistentie in terminologie en geef suggesties om de zinsstructuur te variëren voor betere leesbaarheid."
 5. Bewaar de prompt. Deze is nu beschikbaar voor eenvoudig hergebruik bij toekomstige gesprekken.
 
-Wil je een eerder opgeslagen prompts snel hergebruiken? Klik dan onder in het tekstvak van de UvA AI Chat op het boekje-icoon <Icon name="book_2" color="black" size={20} /> om een lijst van recente prompts te zien en de gewenste prompt direct in te voegen.
+Wil je een eerder opgeslagen prompt snel hergebruiken? Klik dan in het tekstvak van de UvA AI Chat op het plusteken <Icon name="Plus" color="black" size={20} /> en kies **Prompt library** <Icon name="book_2" color="black" size={20} /> om je prompts te zien en de gewenste prompt direct in te voegen.
 
 - - -
 

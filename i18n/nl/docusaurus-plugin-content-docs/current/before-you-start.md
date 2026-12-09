@@ -16,7 +16,7 @@ Voor vragen over deze handleiding en UvA AI Chat, neem contact op via [ai-tlc@uv
 
 Deze handleiding wordt ontwikkeld door TLC-Centraal (zie tlc.uva.nl)
 
-**Versie 2.0** | Gepubliceerd op 5 oktober 2026
+**Versie 2.0** | Gepubliceerd op 5 oktober 2026 | Laatst bijgewerkt op 9 december 2026
 
 - - -
 
@@ -61,7 +61,9 @@ Raadpleeg voor verdere richtlijnen de UvA-informatie over verantwoord gebruik va
 
 ## 1.2 Jouw eerste stap: inloggen
 
-Open UvA AI Chat in jouw webbrowser. Voer vervolgens jouw UvA-inloggegevens in; dit zijn jouw emailadres en wachtwoord die gekoppeld zijn aan jouw UvA-account. Voor extra beveiliging is tweefactorauthenticatie (2FA) vereist, waarbij je een verificatiecode moet invoeren die naar jouw mobiele apparaat wordt gestuurd. Na succesvolle authenticatie krijg je toegang tot het dashboard van UvA AI Chat en kun je gebruikmaken van alle functionaliteiten.
+Open UvA AI Chat ([aichat.uva.nl](https://aichat.uva.nl)) in jouw webbrowser en klik op **Continue with UvA**. Voer vervolgens jouw UvA-inloggegevens in: het e-mailadres en wachtwoord die gekoppeld zijn aan jouw UvA-account. Voor extra beveiliging is tweefactorauthenticatie (2FA) vereist: je bevestigt de inlogpoging op je telefoon, bijvoorbeeld door het verzoek goed te keuren in je authenticator-app. Na succesvolle authenticatie zie je het welkomstscherm van UvA AI Chat en kun je gebruikmaken van alle functionaliteiten (zie paragraaf 1.5).
+
+Na een update kan UvA AI Chat een venster **What's new in UvA AI Chat** tonen met een overzicht van de nieuwste wijzigingen. Klik op **Got it** om het te sluiten. Je kunt dit overzicht altijd opnieuw openen via het helpmenu (paragraaf 1.6).
 
 - - -
 
@@ -93,7 +95,7 @@ We raden het gebruik van de Technische ondersteuningsassistent **niet** aan voor
 **Hoe activeer je de Technische Ondersteuningsassistent?**
 
 1. Klik op het "?" icoon <Icon name="HelpCircle" color="black" size={20} /> in de linker zijbalk van UvA AI Chat.
-2. Selecteer *Talk to Technical Support Assistent*.
+2. Selecteer **Talk to Technical Support Assistant**.
 3. Start een nieuw gesprek: de Technische Ondersteuningsassistent is nu actief.
 
 **Praktische gebruiksscenario's**
@@ -151,11 +153,59 @@ Je opent het menu via het **pijltje linksboven in het scherm**. Het menu schuift
 
 Onderin het menu vind je:
 
-* **?** — Aanvullende materialen, zoals de handleiding en E-learning
+* **?** <Icon name="HelpCircle" color="black" size={20} /> — Het helpmenu, met de handleiding, e-learning, What's new, ondersteuning en training (paragraaf 1.6)
 * **Tandwiel-icoon** <Icon name="Settings" color="black" size={20} /> — Instellingen en accountopties
 
 Tik linksbovenin het menu opnieuw om het menu te sluiten.
 
 **Overige functies**
 
-Alle overige functies werken hetzelfde als in de desktopversie. Raadpleeg de betreffende secties in deze handleiding voor meer informatie over de individuele opties.
+Alle overige functies werken hetzelfde als in de desktopversie, ook ShareSquare (Deel 5). Raadpleeg de betreffende secties in deze handleiding voor meer informatie over de individuele opties.
+
+- - -
+
+## 1.5 Werken in het chatvenster
+
+Na het inloggen kom je op de chatpagina. Onder het welkomstbericht vind je het tekstvak voor je bericht. Daaronder helpen knoppen zoals **Writing**, **Research**, **Learning** en **Professional Development** je op weg met een taak.
+
+**Het tekstvak**
+
+| Knop | Wat het doet |
+| --- | --- |
+| Plusteken <Icon name="Plus" color="black" size={20} /> | Een bestand uploaden (paragraaf 2.2), je promptbibliotheek openen (paragraaf 3.2) of een van je extensies aanzetten (paragraaf 4.5) |
+| Afstudeerhoedje <Icon name="school" color="black" size={20} /> | Study Mode aan- of uitzetten (paragraaf 2.9) |
+| Drie puntjes <Icon name="more_vert" color="black" size={20} /> | Internet Search (paragraaf 2.5), Artifacts Creation (paragraaf 2.6) of Image Generation (paragraaf 2.3) aanzetten |
+| Naam van het model, bijvoorbeeld **GPT 6 Luna** | Het taalmodel voor deze chat kiezen (paragraaf 4.1) |
+| Microfoon <Icon name="Mic" color="black" size={20} /> | Je bericht inspreken (paragraaf 2.4) |
+
+**Terwijl de assistent aan het werk is**
+
+Een typindicator laat zien wanneer de assistent aan een antwoord werkt. Het antwoord verschijnt daarna vloeiend terwijl het wordt geschreven. Wisselen tussen chats gaat snel, zodat je even iets kunt opzoeken in een ander gesprek en weer terug kunt gaan.
+
+**Bovenaan een chat**
+
+Bovenaan elke chat staat de titel. Rechts toont een label een schatting van hoeveel energie de chat tot nu toe heeft verbruikt. Klik op het label voor de details (paragraaf 4.2).
+
+**Je weg vinden in lange chats**
+
+In lange chats kun je met een navigator direct terugspringen naar al je eerdere berichten, zodat je niet door het hele gesprek hoeft te scrollen. Wordt een chat te lang? Dan krijg je een duidelijke melding over wat er is gebeurd (paragraaf 2.1).
+
+- - -
+
+## 1.6 Hulp en ondersteuning
+
+Klik op het vraagteken <Icon name="HelpCircle" color="black" size={20} /> onderaan de linker zijbalk om het helpmenu te openen. Hier vind je:
+
+| Menu-item | Wat je er vindt |
+| --- | --- |
+| **Getting started** | De e-learning die je stap voor stap door de basis van UvA AI Chat leidt, in het Engels of Nederlands |
+| **E-Learning AI-Literacy** | E-learning over AI-geletterdheid, voor docenten en voor studenten |
+| **User Manual UvA AI Chat** | Deze handleiding, in het Engels of Nederlands |
+| **Take a tour of UvA AI Chat** | Een rondleiding door UvA AI Chat |
+| **What's new** | Een overzicht van de nieuwste wijzigingen in UvA AI Chat |
+| **Talk to Technical Support Assistant** | Een chat met de Technische Ondersteuningsassistent (paragraaf 1.3) |
+| **Disclaimer** | De disclaimer van UvA AI Chat |
+| **Book Support & Training** | De website van het supportteam van UvA AI Chat, waar je ondersteuning of een training kunt boeken |
+| **Feedback Form** | Een formulier om je feedback op UvA AI Chat te geven |
+
+<img src="/img/uploads/screenshot-2026-12-09-help-menu.png" alt="UvA AI Chat" style={{width: '100%', maxWidth: '380px', marginBottom: '2rem'}} />
