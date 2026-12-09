@@ -17,6 +17,8 @@ Open ShareSquare via the share icon <Icon name="Share2" color="black" size={20} 
 | **Your uploads** | Manage the assets you have shared (section 5.6) |
 | **+ Add** | Share an asset of your own (section 5.5) |
 
+ShareSquare also works on your phone. See section 1.4 for how to open the menu there.
+
 **ShareSquare, Groups or sharing a chat?**
 
 UvA AI Chat offers several ways to share your work. Choose the one that fits your purpose:

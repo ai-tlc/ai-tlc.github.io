@@ -24,7 +24,7 @@ Any information you enter UvA AI Chat falls under the same security and privacy 
 
 ## The AI doesn't seem to fully understand my long conversations or documents. Why is that?
 
-This probably relates to the "context window." The AI can only "remember" a limited amount of text at a time. So, if you have a very long conversation or upload many documents, the AI may not be able to process all of it. If your conversation gets long, start a new chat (you can summarize the original chat and bring that summary with you). If your document is long, try asking specific questions about sections of it, summarize it yourself first, or break it up and let the AI summarize each part. You can also try selecting a model with a larger context window if one is available.
+This probably relates to the "context window." The AI can only "remember" a limited amount of text at a time. So, if you have a very long conversation or upload many documents, the AI may not be able to process all of it. If your conversation gets long, start a new chat (you can summarize the original chat and bring that summary with you). If your document is long, try asking specific questions about sections of it, summarize it yourself first, or break it up and let the AI summarize each part. You can also try selecting a model with a larger context window if one is available. When a chat gets too long, UvA AI Chat shows a clear message explaining what happened (see section 2.1).
 
 - - -
 

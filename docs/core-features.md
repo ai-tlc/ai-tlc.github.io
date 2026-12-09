@@ -54,7 +54,7 @@ Every language model can process only a limited amount of text per conversation:
 
 In addition, UvA AI Chat keeps only the last 30 messages of a conversation in the active context. This keeps responses accurate and limits energy use and costs. Older messages fall outside the active context unless you create a summary of the conversation.
 
-UvA AI Chat notifies you when you reach 30 messages and when the context window is 40% full. You can then summarize the conversation or keep chatting. When you summarize, you can specify what the summary should include. Once the context window is full, you can continue in the same chat with a summary or create a new chat.
+UvA AI Chat notifies you when you reach 30 messages and when the context window is 40% full. You can then summarize the conversation or keep chatting. When you summarize, you can specify what the summary should include. Once the context window is full, you can continue in the same chat with a summary or create a new chat. If a chat gets too long, you get a clear message explaining what happened.
 
 
 **Memory**
@@ -105,7 +105,11 @@ One of the most powerful features of UvA AI Chat is the ability to upload your o
 
 ### Uploading documents
 
-With UvA AI Chat, uploading documents is simple. Go to the text entry field at the bottom of the screen and click the paperclip icon <Icon name="attach_file" color="black" size={20} />. Then select the files you want to add from your computer. Once uploaded, the documents are immediately available for further use within the current conversation.
+With UvA AI Chat, uploading documents is simple. Go to the text entry field at the bottom of the screen, click the plus icon <Icon name="Plus" color="black" size={20} /> and choose **Upload file** <Icon name="attach_file" color="black" size={20} />. Then select the files you want to add from your computer. Once uploaded, the documents are immediately available for further use within the current conversation.
+
+While your files are still uploading, you cannot send your message yet. This way, your attachments always reach the assistant.
+
+**Tip!** Pasting a very long text into the text entry field? UvA AI Chat then attaches the text as a file, so your message stays easy to read.
 
 ### Supported file formats
 
@@ -121,7 +125,7 @@ Once uploaded, the AI won't do anything with the document until you give an inst
 
 A researcher is working on a literature review and has a 50-page PDF report that's relevant to her research.
 
-1. **Uploading:** She clicks the paperclip and uploads the PDF report to the chat.
+1. **Uploading:** She clicks the plus icon, chooses **Upload file** and uploads the PDF report to the chat.
 2. **Prompting:** Next, she asks a specific question about the document's content. An effective prompt could be: "Analyze the recently uploaded report and identify all sections related to sustainable policy. Summarize the key recommendations in bullet points, and for each recommendation, cite the page number where it can be found."
 
 With this approach, the researcher saves time and receives a focused, actionable analysis of the uploaded text, ready for use in her own work.
@@ -134,7 +138,7 @@ The technology by which uploading and analyzing documents functions is called Re
 
 ## 2.3 Generating and analysing images
 
-In addition to text-based tasks, UvA AI Chat can also generate images based on your descriptions. This is useful for creating illustrations for presentations, visualizing concepts, or for creative projects. To generate an image, simply ask for one in the chat's text box. As with textual prompts, the more detailed and specific your description, the better the result will fit your expectations. As always, you can ask AI to help you refine your prompt. Note that the image generator in UvA AI Chat is not yet reliable for creating images containing text.
+In addition to text-based tasks, UvA AI Chat can also generate images based on your descriptions. This is useful for creating illustrations for presentations, visualizing concepts, or for creative projects. To generate an image, simply ask for one in the chat's text box. To make sure an image is generated, you can also switch on **Image Generation** via the three dots <Icon name="more_vert" color="black" size={20} /> in the text box. As with textual prompts, the more detailed and specific your description, the better the result will fit your expectations. As always, you can ask AI to help you refine your prompt. Note that the image generator in UvA AI Chat is not yet reliable for creating images containing text.
 
 ### Practical example of a detailed image prompt
 
@@ -145,7 +149,7 @@ Instead of asking something like "make a picture of a flower," you'll get far be
 
 ### Analyzing images
 
-Use the photo icon <Icon name="image" color="black" size={20} /> at the bottom right of the text box to add images. After uploading, the AI can describe and interpret the content. Always include a prompt explaining what you want the AI to analyze. Note: the AI cannot always accurately interpret text, charts, or tables contained within images. In addition to uploading images using the paperclip icon <Icon name="attach_file" color="black" size={20} />, you can now also paste images directly into the chat. Simply copy an image from your computer or a webpage and paste it into the text entry field of UvA AI Chat. The image will be uploaded and ready for analysis.
+To add an image, click the plus icon <Icon name="Plus" color="black" size={20} /> in the text box and choose **Upload file**. After uploading, the AI can describe and interpret the content. Always include a prompt explaining what you want the AI to analyze. Note: the AI cannot always accurately interpret text, charts, or tables contained within images. In addition to uploading images via **Upload file**, you can also paste images directly into the chat. Simply copy an image from your computer or a webpage and paste it into the text entry field of UvA AI Chat. The image will be uploaded and ready for analysis.
 
 - - -
 
@@ -185,7 +189,7 @@ Under Settings → Speech → Voice, you can select a voice for text-to-speech n
 
 ### Letting the AI search the internet
 
-UvA AI Chat has a 'knowledge cutoff'; its knowledge is not up-to-date. To have the AI work with recent, online information, you can enable the internet search function. To do this, click on the 'swiss army knife' icon <Icon name="tune" color="black" size={20} /> in the top right of a chat window and check 'Internet Search'. After you have activated the function, it is important that you state in your prompt that the AI should use the internet. For example, start your question with: "Search the internet for...". Please keep in mind that this functionality is still in development and does not always work flawlessly.
+UvA AI Chat has a 'knowledge cutoff'; its knowledge is not up-to-date. To have the AI work with recent, online information, you can enable the internet search function. Whether the assistant may search the internet is set under **Settings** <Icon name="Settings" color="black" size={20} /> > **General** > **Internet Search**. To make sure the AI searches the internet in a chat, click the three dots <Icon name="more_vert" color="black" size={20} /> in the text box and choose **Internet Search**. It also helps to state in your prompt that the AI should use the internet. For example, start your question with: "Search the internet for...". Please keep in mind that this functionality is still in development and does not always work flawlessly.
 
 ### Use the Web Scraper tool
 
@@ -212,6 +216,7 @@ UvA AI Chat has access to a **`web_scrape`** tool that lets it fetch and read th
 * Reads **static content**, dynamically loaded content (e.g., JavaScript-rendered pages) may not always be fully captured
 * Does **not** browse the web autonomously, you need to provide the URL
 * UvA AI Chat can only scrape **one page per message**
+* If a website blocks access, UvA AI Chat tells you so in a clear message
 
 **How to scrape a webpage:**
 
@@ -229,7 +234,7 @@ The "Artifacts" feature in UvA AI Chat is a powerful tool designed to support co
 
 ### How to use artifacts
 
-1. **Activate the feature:** To begin, you must select the "Artifact Creation" feature within the UvA AI Chat interface (click the three dots in the chat window). This signals to the AI that you are looking for a output in a separate window for further editing.
+1. **Activate the feature:** To begin, you must select the "Artifact Creation" feature within the UvA AI Chat interface (click the three dots <Icon name="more_vert" color="black" size={20} /> in the text box). This signals to the AI that you are looking for a output in a separate window for further editing.
 2. **Provide a clear instruction:** In the chat box, enter an instruction that clearly defines the topic and the type of artifact you need. For example, you could prompt the AI with: "create an artifact comparing Keynesian and Neoclassical economic theories."
 3. **Review the generated output:** The AI will then produce an artifact based on your request. In the example of economic theories, the output could be an overview of the key principles, assumptions and political implications.
 4. **Collaborate on revisions:** The platform allows you to refine the artifact collaboratively. You can make direct edits in the dedicated text or code window, or you can give the AI further instructions in the chat to modify or expand a specific section of the artifact. You can also select pieces of text or code and ask AI to modify those.
@@ -241,7 +246,13 @@ In Artifacts, you can also build prototypes of websites, interactive apps, data 
 
 All your artifacts are also collected on a separate page, so you can find them without searching through your chats. To open this page, click the code icon <Icon name="Code" color="black" size={20} /> in the left sidebar.
 
-The page gives an overview of the artifacts from all your chats, grouped into Apps and Documents. You cannot create a new artifact here: you still do that in a chat, as described above. What the page adds is a way to open and work on your artifacts separately from the chat.
+The page gives an overview of the artifacts from all your chats. What the page adds is a way to find, open and work on your artifacts separately from the chat:
+
+* **Filters:** use **All**, **Apps** and **Documents** at the top of the page to show one type of artifact.
+* **Search and sort:** use the search field to find an artifact. With the sort button, you order the artifacts by date created, date edited, name or number of versions. You can also switch to a list view.
+* **Pin:** pin the artifacts you use most, so you can find them quickly. Click the pin icon on an artifact, or click the three dots <Icon name="more_vert" color="black" size={20} /> next to it and choose **Pin**.
+
+You cannot create a new artifact on this page: the **Make new** button opens a new chat, where you create the artifact as described above.
 
 Click an artifact to open it in full screen. From there you can:
 
@@ -337,31 +348,31 @@ For code files, UvA AI Chat can generate many different programming languages. W
 
 - - -
 
-## 2.8 Creating diagrams with *Mermaid*
+## 2.8 Creating diagrams with Mermaid
 
 UvA AI Chat can help you create diagrams using **Mermaid**. Mermaid is a simple text-based way to describe diagrams. This is useful for visualizing complex processes, organizing ideas, or creating schemes for presentations and reports.
 
 **How do you create a Mermaid diagram?**
 
-To get a diagram that you can use directly, you need to explicitly ask for a *Mermaid diagram*, like the example below:
+To get a diagram that you can use directly, you need to explicitly ask for a *Mermaid diagram*, for example:
 
-<img src="/img/uploads/screenshot-2026-03-03-at-15.42.51.png" alt="UvA AI Chat" style={{width: '100%', marginBottom: '2rem'}} />
+> "Create a Mermaid flowchart of the writing process: brainstorm, outline, write a first draft, get feedback, revise and proofread."
+
+UvA AI Chat creates the diagram as an artifact: it opens in a panel next to the chat. There you can switch between the diagram (**Preview**) and its code (**Code**), zoom in and out, and download or copy the diagram (see section 2.6).
 
 **Other types of diagrams**
 
 You can ask UvA AI Chat for a variety of Mermaid diagrams in the same way, for example:
 
-\- Sequence diagrams
-
-\- Gantt charts
-
-\- Pie charts
+* Sequence diagrams
+* Gantt charts
+* Pie charts
 
 Formulate your prompt for example like this:
 
 “*Create a pie chart in Mermaid to show division of types of pie: Apple (30) Cherry (20) Pumpkin (25) Blueberry (15) Pecan (10)*”
 
-<img src="/img/uploads/screenshot-2026-03-05-at-10.10.24.png" alt="UvA AI Chat" style={{width: '100%', marginBottom: '2rem'}} />
+**Tip!** For a quick chart or diagram right in the conversation, you don't need Mermaid: see section 2.11.
 
 - - -
 
@@ -400,3 +411,27 @@ Generative UI also makes UvA AI Chat more conversational. The chat can ask **fol
 In this way, Generative UI can support a more guided learning process. You can use it to move step by step through course material, practise retrieval, clarify confusing concepts and turn your own documents into active study exercises.
 
 Please keep in mind that an AI-generated quiz and its grading may contain errors or hallucinations, and do not constitute an official or representative assessment of any course or module. Use the quiz as a study aid, not as a definitive indication of what will be tested or how your work would be graded.
+
+- - -
+
+## 2.11 Charts and diagrams in your chat
+
+UvA AI Chat can draw interactive charts and diagrams directly in the conversation. These visuals help when you want to see a trend in a set of numbers, compare options side by side, or understand how the steps of a process fit together.
+
+You can ask for a visual directly, for example:
+
+> "Show in a chart how the average monthly temperature in Amsterdam changes over the year."\
+> "Make a diagram of the steps in the peer feedback process."\
+> "Compare these three research methods side by side."
+
+You can also let the assistant decide for itself when a visual would help.
+
+<img src="/img/uploads/screenshot-2026-12-09-chart-in-chat.png" alt="UvA AI Chat" style={{width: '100%', marginBottom: '2rem'}} />
+
+The charts are interactive: move your mouse over a point to see the exact value. As with any AI output, check the numbers behind a chart before you use it.
+
+**Turning visuals off**
+
+Prefer answers without visuals? Click **Settings** <Icon name="Settings" color="black" size={20} /> in the bottom left corner, choose **Beta Features** and switch off **Inline Visuals**.
+
+Do you want a diagram that you can edit or reuse in another document? Then ask for a Mermaid diagram (section 2.8).

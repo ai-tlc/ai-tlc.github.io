@@ -6,38 +6,61 @@ slug: /advanced-usage
 ---
 ## 4.1 Choosing the right Language Model
 
-UvA AI Chat gives you access to a range of advanced AI models (Large Language Models). The default, GPT-6.1 Sol, is a strong all-rounder and works well for most tasks, but for specific needs, a different model may deliver better results. For simple tasks, you might prefer a smaller, more efficient model that uses less energy. To set up a different default model for your tasks, select the one best suited to your needs in the Settings menu like shown below.
+UvA AI Chat gives you access to a range of advanced AI models (Large Language Models). The default, GPT 6 Luna, is a fast and efficient all-rounder that works well for most tasks, but for specific needs, a different model may deliver better results. For simple tasks, you might prefer a smaller, more efficient model that uses less energy.
 
-<img src="/img/uploads/screenshot-2026-01-27-111035.png" alt="UvA AI Chat" style={{width: '100%', marginBottom: '2rem'}} />
+To choose a model for a chat, click the name of the model (for example **GPT 6 Luna**) in the text box. A window opens with all available models, their provider, a short description and their energy use: the more lightning bolts, the more energy the model uses. A brain icon marks a reasoning model, which can think step by step through complex problems. Older models are listed under **Legacy models** at the bottom of the window.
+
+<img src="/img/uploads/screenshot-2026-12-09-model-selector.png" alt="UvA AI Chat" style={{width: '100%', marginBottom: '2rem'}} />
+
+To set a different default model for new chats, click **Settings** <Icon name="Settings" color="black" size={20} /> in the bottom left corner and choose a model under **General** > **Default Model**.
+
+**Auto (GPT) and Auto (Claude)**
+
+These two options are still in beta. Instead of using one fixed model, UvA AI Chat picks a suitable model for each message: from OpenAI's latest models with Auto (GPT), or from Anthropic's latest Claude models with Auto (Claude).
+
+**Tip!** Stick to one model per chat. If you switch models, the new model may need to read the whole conversation again, which uses extra energy (see section 4.2).
 
 The table below is a quick reference to help you choose the most suitable AI model for your task. To find out which model works best for your needs, you'll need to experiment - especially if you're running recurring, specific tasks.
 
 ### Comparison of available AI models
 
+The energy column follows the lightning bolts in the model window: one bolt is Low, two is Medium and three is High.
+
 | Model | General Use Cases | Knowledge Cutoff | Energy / Cost (relative) | Type | Context Window Input | Context Window Output |
 | --- | --- | --- | --- | --- | --- | --- |
-| gpt-6.1-sol (default) | Complex analysis, coding, agentic workflows, document-heavy academic and professional work | 30-04-2026 | High | Advanced reasoning model | 1M | 128K |
-| gpt-5.1 | Coding, complex reasoning, advanced analysis, building intelligent agents, high-quality academic or technical work | 30-09-2024 | High | Advanced reasoning model | 400K | 128K |
-| claude-sonnet-4.6 | Complex analysis, coding, agentic workflows, creative work, long-context reasoning, knowledge work | 31-08-2025* | High | Hybrid reasoning model | 1M | 128K |
-| gpt-5-mini | Brainstorming, concept clarification, study planning, working with text/images, faster everyday reasoning tasks | 31-05-2024 | Medium | Efficient reasoning model | 400K | 128K |
-| gpt-5-nano | Very light tasks, short summaries, quick calculations, classification, routine assistant tasks | 31-05-2024 | Medium | Lightweight reasoning model | 400K | 128K |
-| claude-haiku-4.5 | Quick tasks, summaries, document synthesis, routine operations, high-volume workflows, fast coding support | 31-07-2025 | Medium | Fast lightweight reasoning model | 200K | 64K |
-| gpt-oss-120b | Open-source reasoning, coding, multi-step tasks, privacy-conscious or open-model workflows | 01-06-2024 | Low | Open-source reasoning model | 131K | 131K |
-| mistral-small-3.2 | Quick responses, short explanations, lightweight assistant tasks, multilingual and multimodal use | 01-12-2023 | Low | Open-source / open-weight language model | 128K | 128K |
+| GPT 6 Luna (default) | Everyday reasoning, high-volume work, quick and efficient answers to most questions | 18-05-2026 | Medium | Efficient reasoning model | 1M | 128K |
+| GPT 6.1 Sol | Complex reasoning, coding, agentic workflows, long-running and document-heavy academic and professional work | 30-04-2026 | High | Advanced reasoning model | 1M | 128K |
+| GPT 6.1 Terra | Strong reasoning, reliable coding and agentic work at an efficient cost | 01-06-2026 | Medium | Balanced reasoning model | 1M | 128K |
+| Claude Sonnet 5.5 | Everyday coding, agentic workflows and professional work; combines speed and capability | 06-2026 | High | Hybrid reasoning model | 1M | 128K |
+| Claude Haiku 5.5 | Quick questions, summaries and everyday tasks | 06-2026 | Medium | Fast lightweight reasoning model | 1M | 128K |
+| Gemini 4 Argon | Complex reasoning, coding and in-depth analysis of long documents | 03-2026 | High | Advanced reasoning model | 1M (shared with output) | 64K |
+| Gemini 4 Hydrogen | Everyday tasks, quick answers and multi-step work | 03-2026 | Medium | Fast reasoning model | 1M (shared with output) | 64K |
+| Auto (GPT) (beta) | Lets UvA AI Chat pick one of OpenAI's latest models for each message | Depends on the model | Depends on the model | Automatic model selection | Depends on the model | Depends on the model |
+| Auto (Claude) (beta) | Lets UvA AI Chat pick one of Anthropic's latest Claude models for each message | Depends on the model | Depends on the model | Automatic model selection | Depends on the model | Depends on the model |
 
 ### Legacy models
 
 | Model | General Use Cases | Knowledge Cutoff | Energy / Cost (relative) | Type | Context Window Input | Context Window Output |
 | --- | --- | --- | --- | --- | --- | --- |
-| gpt-4.1 | Code, large documents, long-context tasks, tool use, agentic planning, structured language tasks | 01-06-2024 | Medium | Advanced non-reasoning language model | 1M | 32,768 |
-| gpt-4o | Visual content interpretation, diagrams/charts, presentation feedback, general multimodal tasks | 01-10-2023 | High | Multimodal model | 128K | 16,384 |
-| gpt-5 | Complex projects, strategic analysis, advanced coding, deep reasoning, high-quality creative and academic work | 30-09-2024 | High | Advanced reasoning model | 400K | 128K |
+| Claude Sonnet 5 | Coding, agentic workflows and professional work; predecessor of Claude Sonnet 5.5 | 01-2026 | High | Hybrid reasoning model | 1M | 128K |
+| Claude Sonnet 4.6 | Complex analysis, coding, agentic workflows, creative work, long-context reasoning, knowledge work | 31-08-2025* | High | Hybrid reasoning model | 1M | 128K |
+| Claude Haiku 4.5 | Quick tasks, summaries, document synthesis, routine operations, high-volume workflows, fast coding support | 31-07-2025 | Medium | Fast lightweight reasoning model | 200K | 64K |
+| GPT 5.6 Terra | Strong reasoning and high-quality general work | 16-02-2026 | High | Balanced reasoning model | 1M | 128K |
+| GPT 5.6 Luna | Everyday reasoning and high-volume work | 16-02-2026 | Medium | Efficient reasoning model | 1M | 128K |
+| GPT 5.1 | Coding, complex reasoning, advanced analysis, building intelligent agents, high-quality academic or technical work | 30-09-2024 | High | Advanced reasoning model | 400K | 128K |
+| GPT 5 | Complex projects, strategic analysis, advanced coding, deep reasoning, high-quality creative and academic work | 30-09-2024 | High | Advanced reasoning model | 400K | 128K |
+| GPT 5 Mini | Brainstorming, concept clarification, study planning, working with text/images, faster everyday reasoning tasks | 31-05-2024 | Medium | Efficient reasoning model | 400K | 128K |
+| GPT 5 Nano | Very light tasks, short summaries, quick calculations, classification, routine assistant tasks | 31-05-2024 | Low | Lightweight reasoning model | 400K | 128K |
+| GPT 4.1 | Code, large documents, long-context tasks, tool use, agentic planning, structured language tasks | 01-06-2024 | Medium | Advanced non-reasoning language model | 1M | 32,768 |
+| GPT 4o | Visual content interpretation, diagrams/charts, presentation feedback, general multimodal tasks | 01-10-2023 | High | Multimodal model | 128K | 16,384 |
+| GPT OSS 120B | Open-source reasoning, coding, multi-step tasks, privacy-conscious or open-model workflows | 01-06-2024 | Low | Open-source reasoning model | 131K | 131K |
+| Mistral Small 3.2 | Quick responses, short explanations, lightweight assistant tasks, multilingual and multimodal use | 01-12-2023 | Low | Open-source / open-weight language model | 128K | 128K |
 
 - - -
 
 ## 4.2 Viewing your estimated energy use in UvA AI Chat
 
-UvA AI Chat includes a **Usage** dashboard where you can see an estimate of the energy associated with your AI use. This feature is meant to make the environmental impact of generative AI more visible and to support more mindful use of AI in study, teaching, research and work.
+UvA AI Chat shows an estimate of the energy associated with your AI use in two places: in each chat, and in the **Usage** dashboard for all your chats together. This feature is meant to make the environmental impact of generative AI more visible and to support more mindful use of AI in study, teaching, research and work.
 
 The numbers in this dashboard should be read as **estimates**, not as exact measurements. The actual environmental impact of an AI interaction depends on many factors, including the model used, the amount of text processed, the data centre infrastructure, hardware efficiency and the energy mix behind that infrastructure. The dashboard therefore gives an indication of energy use, rather than a precise real-time calculation.
 
@@ -48,6 +71,17 @@ Generative AI systems require computing power, and computing power uses energy. 
 By showing estimated energy use and token use, UvA AI Chat helps users reflect on their own AI use. The purpose is not to discourage the use of AI, but to encourage **deliberate and efficient use**: using AI when it adds value, while avoiding unnecessary processing where possible.
 
 This fits a broader sustainability perspective: responsible AI use is not only about whether you use AI, but also about **how** you use it.
+
+**Energy use per chat**
+
+Each chat shows an estimate of how much energy it has used so far. You'll find it in a badge in the top right corner of the chat, for example **~ 0.0945 Wh**. Click the badge to open the details:
+
+* **This chat:** the estimated energy use of the chat in Wh, with a label such as *Low impact*.
+* **Comparisons** that make the amount easier to picture: the water used to cool the data centre, the share of a full phone battery, and how long a 9 W LED bulb could stay on.
+* **Tokens used** and **Model mix:** how many tokens the chat has used, and which models answered.
+* **Reduce your usage:** a few simple tips for using less energy, such as choosing a smaller model, keeping your chats focused, being specific and sticking to one model per chat.
+
+<img src="/img/uploads/screenshot-2026-12-09-energy-usage.png" alt="UvA AI Chat" style={{width: '100%', maxWidth: '560px', marginBottom: '2rem'}} />
 
 **How to find your usage overview**
 
@@ -96,6 +130,8 @@ The Usage dashboard can help you make small, practical choices in how you use AI
 * Summarise long conversations before continuing, instead of carrying all previous context forward.
 * Use advanced models when the task requires them, but choose lighter or more suitable options for simpler tasks where possible.
 * Ask for focused outputs instead of unnecessarily long responses.
+* Stick to one model per chat: if you switch models, the new model may need to read the whole conversation again.
+* Upload long texts as documents instead of pasting them into the chat.
 
 The main principle is: **use AI when it meaningfully supports your goal, and use it as efficiently as possible.** The Usage dashboard helps make that process more visible.
 
@@ -161,6 +197,10 @@ To add your own extension, click "Add extension":
 * **Headers:** Define the necessary headers for the API calls. A default "Content-Type" header with the value "application/json" is shown. You can add more headers by clicking "Add Header." The platform also supports securing header values stored in Azure Key Vault.
 * **Functions:** Add the specific functions that the extension will perform by clicking "Add Function." These functions can support various API requests, including GET, POST, and PUT, allowing the extension to both retrieve data and trigger actions.
 * **Submit:** Once all the details are filled out, click the "Submit" button to finalize the creation of your extension.
+
+### Using an extension in a chat
+
+To use one of your extensions, click the plus icon <Icon name="Plus" color="black" size={20} /> in the text box, choose **Use an extension** and select the extension. You can do this before you send your first message in a new chat, so the extension works from the start.
 
 ### Practical example of using an extension
 
