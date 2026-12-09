@@ -24,7 +24,7 @@ Informatie die je invoert in UvA AI Chat valt onder hetzelfde beveiligings- en p
 
 ## De AI lijkt mijn lange gesprekken of documenten niet helemaal te snappen. Hoe kan dat?
 
-Dat heeft waarschijnlijk te maken met het "context window". De AI kan maar een beperkte hoeveelheid tekst tegelijk 'onthouden'. Als je dus een heel lang gesprek hebt, of heel veel documenten uploadt, dan kan het zijn dat de AI daar dus een deel van niet kan verwerken. Als je een heel lang gesprek hebt, begin dan een nieuw gesprek (je kan het originele gesprek laten samenvatten en meenemen). Als je document heel lang is, probeer dan specifiekere vragen te stellen over onderdelen van het document, of vat het document eerst zelf samen voordat je het aan de AI geeft, of knip het zelf op en laat AI een samenvatting maken van de stukjes. Je kunt ook proberen een model te selecteren met een groter context window als dat beschikbaar is.
+Dat heeft waarschijnlijk te maken met het "context window". De AI kan maar een beperkte hoeveelheid tekst tegelijk 'onthouden'. Als je dus een heel lang gesprek hebt, of heel veel documenten uploadt, dan kan het zijn dat de AI daar dus een deel van niet kan verwerken. Als je een heel lang gesprek hebt, begin dan een nieuw gesprek (je kan het originele gesprek laten samenvatten en meenemen). Als je document heel lang is, probeer dan specifiekere vragen te stellen over onderdelen van het document, of vat het document eerst zelf samen voordat je het aan de AI geeft, of knip het zelf op en laat AI een samenvatting maken van de stukjes. Je kunt ook proberen een model te selecteren met een groter context window als dat beschikbaar is. Wordt een chat te lang, dan krijg je een duidelijke melding over wat er is gebeurd (zie paragraaf 2.1).
 
 - - -
 

@@ -6,11 +6,13 @@ slug: /personalization-collaboration
 ---
 ## 3.1 Personal settings: Custom Instructions and Memory
 
-To get the most out of UvA AI Chat, it's worth configuring it to match your preferences. To do this, go to the settings by clicking **Settings** <Icon name="Settings" color="black" size={20} /> at the bottom left of the screen. Here, you can immediately set your preferred theme (light/dark). Next, click on 'Personalization' for the most important personalization options:
+To get the most out of UvA AI Chat, it's worth configuring it to match your preferences. To do this, go to the settings by clicking **Settings** <Icon name="Settings" color="black" size={20} /> at the bottom left of the screen. Under **General**, you can immediately set your preferred theme (light, dark or system) and language. Next, click on 'Personalization' for the most important personalization options:
 
 * **'Memory Creation':** Enable this to let UvA AI Chat save information about your previous prompts and conversations. This allows the AI to remember context from earlier interactions, such as your field of study (e.g. astronomy) or your hobbies (like cooking).
 * **'Memory Context':** For the chat to actually use your stored 'memories' in new conversations, you'll also need to enable this option.
 * **'Memory Management':** Here, you can review and manage the information UvA AI Chat has stored about you. You can adjust or delete saved memories at any time.
+* **'Conversation Style':** Set the general style of the assistant's responses.
+* **'Use Custom Instructions':** Switch your custom instructions on or off.
 * **'Custom Instructions':** Specify how you want the AI to behave or the writing style it should use by default. These instructions are applied in the background to every conversation you start (unless you're using a persona).
 
 ### Practical example of 'Custom Instructions'
@@ -43,7 +45,7 @@ Suppose you frequently write academic texts in English and want them checked for
 4. Paste your prompt in the text field: "Analyze the attached English text. Act as an experienced editor for an academic journal. Identify and correct sentences that are too informal for scientific publication. Replace colloquial language with formal alternatives, check for consistency in terminology, and suggest ways to vary sentence structure for better readability."
 5. Save the prompt. It's now available for easy reuse in future conversations.
 
-Want to quickly reuse a previously saved prompt? Just click the book icon <Icon name="book_2" color="black" size={20} /> at the bottom of the text box in UvA AI Chat to see a list of your recent prompts and insert the one you need instantly.
+Want to quickly reuse a previously saved prompt? Click the plus icon <Icon name="Plus" color="black" size={20} /> in the text box of UvA AI Chat and choose **Prompt library** <Icon name="book_2" color="black" size={20} /> to see your prompts and insert the one you need instantly.
 
 - - -
 
@@ -219,7 +221,7 @@ For all Project-specific functionalities, see below.
 
 <img src="/img/uploads/screenshot-2026-06-02-at-11.05.07.png" alt="UvA AI Chat" style={{width: '100%', marginBottom: '2rem'}} />
 
-**+**: Upload documents to this specific chat, or the entire project. The project will save that file under "Project files". You can also access your Promp Library here to select frequently used prompts.
+**+**: Upload documents to this specific chat, or the entire project. The project will save that file under "Project files". You can also access your Prompt Library here to select frequently used prompts.
 
 **Chats in this project**: Access and revisit previously used conversations from within the project. You can also import existing chats from the general chat using "Add existing chat".
 
@@ -282,7 +284,7 @@ To create a group, click the "Add Group" button. Fill in the following textboxes
 
 By creating a group, you can share specific chats, personas, or prompts. You control whether added members can only use the personas ('Members') or also edit them ('Owners'). As a teacher, for example, you might add students as members so they can use a specific persona you've created. You can also set a start and end date for the group if needed. Good to know: as owner of the group, you can hide member visibility from others by toggling "hide members from each other" in the options menu
 
-**Tip!** You can now share annoucements with members of your group by using the button "Post Announcement".
+**Tip!** You can now share announcements with members of your group by using the button "Post Announcement".
 
 <img src="/img/uploads/screenshot-2026-05-02-at-16.23.50.png" alt="UvA AI Chat" style={{width: '100%', marginBottom: '2rem'}} />
 

@@ -16,7 +16,7 @@ For questions about this guide and UvA AI Chat, please contact [ai-tlc@uva.nl](m
 
 This manual is developed by TLC Central (see tlc.uva.nl)
 
-**Version 2.0** | Published 5th of October 2026
+**Version 2.0** | Published 5th of October 2026 | Last updated 9th of December 2026
 
 - - -
 
@@ -62,7 +62,9 @@ For further guidance, consult the UvA information on responsible use of AI, data
 
 ## 1.2 Your first step: logging in
 
-Open AI Chat in your webbrowser. Enter your UvA login details - this means your email address and password linked to your UvA account. For additional security, two-factor authentication (2FA) is required; you'll need to enter a verification code sent to your mobile device. After successful authentication, you'll have access to the UvA AI Chat dashboard and can use all its features.
+Open UvA AI Chat ([aichat.uva.nl](https://aichat.uva.nl)) in your web browser and click **Continue with UvA**. Enter your UvA login details: the email address and password linked to your UvA account. For additional security, two-factor authentication (2FA) is required: confirm the sign-in on your phone, for example by approving the request in your authenticator app. After successful authentication, you'll see the welcome screen of UvA AI Chat and can use all its features (see section 1.5).
+
+After an update, UvA AI Chat may show a **What's new in UvA AI Chat** window with an overview of the latest changes. Click **Got it** to close it. You can open this overview again at any time via the help menu (section 1.6).
 
 - - -
 
@@ -94,7 +96,7 @@ We do not recommend using the Technical Support Assistant for general academic t
 **How to activate the Technical Support Assistant?**
 
 1. Click the "?" icon <Icon name="HelpCircle" color="black" size={20} /> in the left sidebar of UvA AI Chat.
-2. Select Talk to Technical Support Assistant.
+2. Select **Talk to Technical Support Assistant**.
 3. Start a new conversation: the Technical Support Assistant is now active.
 
 **Practical use cases**
@@ -152,11 +154,59 @@ You can open the menu using the **arrow in the top-left corner of the screen**. 
 
 At the bottom of the menu you will find:
 
-* **?** — Additional materials, such as the manual and E-learning
+* **?** <Icon name="HelpCircle" color="black" size={20} /> — The help menu, with the manual, e-learning, What's new, support and training (section 1.6)
 * **Gear icon** <Icon name="Settings" color="black" size={20} /> — Settings and account options
 
 Tap on the arrow in the top left of the menu again to close it.
 
 **Other features**
 
-All other features work the same as in the desktop version. Refer to the relevant sections in this manual for more information on the individual options.
+All other features work the same as in the desktop version, including ShareSquare (Part 5). Refer to the relevant sections in this manual for more information on the individual options.
+
+- - -
+
+## 1.5 Working in the chat window
+
+After logging in, you start on the chat page. Below the welcome message you'll find the text box for your message. Underneath it, buttons such as **Writing**, **Research**, **Learning** and **Professional Development** help you get started on a task.
+
+**The text box**
+
+| Button | What it does |
+| --- | --- |
+| Plus <Icon name="Plus" color="black" size={20} /> | Upload a file (section 2.2), open your prompt library (section 3.2) or switch on one of your extensions (section 4.5) |
+| Graduation cap <Icon name="school" color="black" size={20} /> | Switch Study Mode on or off (section 2.9) |
+| Three dots <Icon name="more_vert" color="black" size={20} /> | Switch on Internet Search (section 2.5), Artifacts Creation (section 2.6) or Image Generation (section 2.3) |
+| Name of the model, for example **GPT 6 Luna** | Choose the language model for this chat (section 4.1) |
+| Microphone <Icon name="Mic" color="black" size={20} /> | Dictate your message (section 2.4) |
+
+**While the assistant is working**
+
+A typing indicator shows when the assistant is working on a reply. The answer then appears smoothly while it is being written. Switching between chats is fast, so you can quickly look something up in another conversation and come back.
+
+**At the top of a chat**
+
+At the top of each chat you'll find its title. On the right, a badge shows an estimate of how much energy the chat has used so far. Click the badge for the details (section 4.2).
+
+**Finding your way in long chats**
+
+In long chats, a navigator lets you jump straight back to any of your earlier messages, so you don't have to scroll through the whole conversation. Does a chat get too long? Then UvA AI Chat shows a clear message explaining what happened (section 2.1).
+
+- - -
+
+## 1.6 Help and support
+
+Click the question mark <Icon name="HelpCircle" color="black" size={20} /> at the bottom of the left sidebar to open the help menu. Here you'll find:
+
+| Menu item | What you'll find there |
+| --- | --- |
+| **Getting started** | The e-learning that walks you through the basics of UvA AI Chat, in English or Dutch |
+| **E-Learning AI-Literacy** | E-learning on AI literacy, for lecturers and for students |
+| **User Manual UvA AI Chat** | This manual, in English or Dutch |
+| **Take a tour of UvA AI Chat** | A guided tour of UvA AI Chat |
+| **What's new** | An overview of the latest changes in UvA AI Chat |
+| **Talk to Technical Support Assistant** | A chat with the Technical Support Assistant (section 1.3) |
+| **Disclaimer** | The disclaimer of UvA AI Chat |
+| **Book Support & Training** | The website of the UvA AI Chat support team, where you can book support or a training |
+| **Feedback Form** | A form to share your feedback on UvA AI Chat |
+
+<img src="/img/uploads/screenshot-2026-12-09-help-menu.png" alt="UvA AI Chat" style={{width: '100%', maxWidth: '380px', marginBottom: '2rem'}} />

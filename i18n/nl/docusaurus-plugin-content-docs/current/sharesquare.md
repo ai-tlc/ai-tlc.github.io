@@ -17,6 +17,8 @@ Je opent ShareSquare via het deel-icoon <Icon name="Share2" color="black" size={
 | **Your uploads** | De assets beheren die je zelf hebt gedeeld (paragraaf 5.6) |
 | **+ Add** | Zelf een asset delen (paragraaf 5.5) |
 
+ShareSquare werkt ook op je telefoon. In paragraaf 1.4 lees je hoe je daar het menu opent.
+
 **ShareSquare, Groups of een chat delen?**
 
 UvA AI Chat biedt verschillende manieren om je werk te delen. Kies de manier die bij je doel past:
